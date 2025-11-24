@@ -1,0 +1,9 @@
+matplotlib
+numpy
+pandas
+pyarrow
+seaborn
+requests
+python-dotenv
+gdown
+
